@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "everythingmod:block/device_computer_side",
+    "east": "everythingmod:block/device_computer_side",
+    "north": "everythingmod:block/device_computer_front_off",
+    "particle": "everythingmod:block/device_computer_side",
+    "south": "everythingmod:block/device_computer_side",
+    "up": "everythingmod:block/device_computer_side",
+    "west": "everythingmod:block/device_computer_side"
+  }
+}
